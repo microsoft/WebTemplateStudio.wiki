@@ -18,7 +18,7 @@ There are 6 commands available in the CLI:
 6. get project types: currently we only support 1 project type, it is FullStack (not used in WebTS)
 
 Example:
-The frameworks shown in the page, all those 5 frameworks information are coming from CoreTS CLI.
+The frameworks shown in the page, all those 5 frameworks information are coming from CoreTS CLI. In the client you send commands to the extension, then in the extension it receives the command and maps to a function. In the function, it sends the CLI executable the get framework command and receives response from the CLI executable. Then the extension sends the response to the client. In the client app.tsx, it listens messages from the extension and updates the Redux store. Once Redux store updates, the UI gets re-render and show the 5 frameworks.
 
 [Code](https://github.com/microsoft/WebTemplateStudio/pull/916)
 
