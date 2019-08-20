@@ -3,7 +3,7 @@
 
 ### A Default Template
 
-The first step is to create some default templates for the frontend framework. The default template is that part of the generated frontend that would be generated no matter if the user selects any pages. A general convention would be to store the default templates under templates/Web/Project/{FrameworkName}Default Folder. Typically, it would contain the folder structure of the frontend application, including navigation component and footer component.
+The first step is to create some default templates for the frontend framework. The default template is that part of the generated frontend that would be generated no matter if the user selects any pages. The default templates code is under templates/Web/Project/{FrameworkName}Default. Typically, it would contain the folder structure of the frontend application, including navigation component and footer component.
 
 The second step is to create pages templates for the frontend framework. There 4 pages (including Blank, Grid, Master Detail, List) for each frontend framework. Based on what pages a user selects, each selected page templates gets inserted into the generated project.
 
