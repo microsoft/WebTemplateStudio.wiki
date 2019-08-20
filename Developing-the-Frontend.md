@@ -62,4 +62,52 @@ Translations contains all the strings and its translations in different language
 
 # Redux Architecture
 
-TODO
+Redux is employed as the state management library for the Front-end application. Read Redux docs for more information [here](https://redux.js.org/introduction/getting-started)
+Docs for integrating Redux with a React application can be found [here](https://redux.js.org/basics/usage-with-react)
+
+In this section, we shall describe the state architecture of the application. Below is an overview of the state structure of the application:
+
+* **vscode**
+    * **isVsCodeApiAcquired**: Boolean expression to check if the state contains vscode object
+    * **vscodeObject**: Actual vscode object that client gets from the extension when the wizard launches.
+
+* **wizardContent**
+    * **backendOptions**: Object containing information about all the backend frameworks supported by the application
+    * **frontendOptions**: Object containing information about all the frontend frameworks supported by the application
+    * **pagesOptions**: Object containing information about all the pages supported by the application given the frontend framework.
+    * **previewStatus**: Boolean that is true if the extension is launched in preview mode
+    * **createProjectButton**: Boolean that is true if the `Create Project` button should be enabled.
+    * **enableQuickStart**: Boolean that is true if the user chooses the quick start option to generate the project.
+
+* **Selection**
+    * **appType**: Information that contains what type of application has been selected. In the current setup, this has been defaulted to a Full Stack Application.
+    * **frontendFramework**: Object containing information about the front-end framework currently selected by the user.
+    * **backendFramework**: Object containing information about the back-end framework currently selected by the user.
+    * **pages**: Array signifying all the pages selected by the user
+    * **services**:
+         * **AzureFunctions**: contains information about the available azure functions and the selections made by the user.
+         * **cosmosDB**: contains information about the available cosmosDB APIs and the selections made by the user.
+         * **AppService**: contains information about the app service and the selections made by the user.
+    * **outputPathObject**: Object containing the destination path of the project and validation status.
+    * **pageCount**: Object containing information about the count of each type of page selected. This helps to determine the count that would be appended to the next page selected by the user.
+
+* **azureProfileData**:
+    * **isLoggedIn**: Boolean that is true if the user is logged into azure portal
+    * **profileData**: information about the subscriptions created by the user
+
+* **wizardRoutes**:
+    * **isVisited**: Object containing the visited status for each page in the wizard.
+
+* **generationStatus**:
+    * **genStatus**:
+        * **templates**: Object containing information if the templates were generated successfully
+        * **cosmos**: Object containing information if the comsosDB selected was deployed successfully.
+        * **azureFunctions**: Object containing information if the azure Functions selected were deployed successfully.
+        * **AppService**: Object containing information if the azure app service was deployed successfully.
+
+* **dependencyInfo**:
+    * **dependencies**: Object containing the various dependencies like `Node` and ‘Python’ along with the status if they have been installed in the user’s machine.
+
+* **versions**:
+    * **templatesVersion**: current version of the templates used by the extension.
+    * **wizardVersion**: current version of the wizard used by the extension
