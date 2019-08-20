@@ -5,11 +5,11 @@
 
 The first step is to create some default templates for the frontend framework. The default template is that part of the generated frontend that would be generated no matter if the user selects any pages. The default templates code is under _templates/Web/Project/{FrameworkName}Default_. Typically, it would contain the folder structure of the frontend application, including navigation component and footer component.
 
-The second step is to create pages templates for the frontend framework. There 4 pages (including Blank, Grid, Master Detail, List) for each frontend framework. Based on what pages a user selects, each selected page templates gets inserted into the generated project.
+The second step is to create pages templates for the frontend framework. There are 4 pages (Blank, Grid, Master Detail, List) for each frontend framework. Based on what pages a user selects, each selected page template gets inserted into the generated project.
 
 ### Composition Templates
 
-This portion of templates are depending on users’ pages selection, some code snippet will be needed to insert into the default templates, like items on the navigation bar, routings, etc. [How to do composition](https://github.com/microsoft/WindowsTemplateStudio/blob/dev/docs/templates.md)
+This portion of templates are depending on users’ pages selection, some code snippets will need to be inserted into the default templates, like items on the navigation bar, routings, etc. [How to do composition](https://github.com/microsoft/WindowsTemplateStudio/blob/dev/docs/templates.md)
 
 **Status about Angular/React/Vue**
 
@@ -17,7 +17,7 @@ React is the most popular frontend framework. However, there is some feedback fr
 
 Angular got verified by experts and experienced users, we implemented the feedback from them. More details and merged PRs can be found in [GitHub Issue #681](https://github.com/microsoft/WebTemplateStudio/issues/681).
 
-Vue.js was also verified by experts and improved based on the feedback. More details and merged PRs can be found in [GitHub Issue #978](https://github.com/microsoft/WebTemplateStudio/issues/978)
+Vue.js was also verified by experts and improved based on the feedback. [GitHub Issue #978](https://github.com/microsoft/WebTemplateStudio/issues/978)
 
 ## Add Backend Framework
 
