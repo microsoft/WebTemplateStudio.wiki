@@ -10,10 +10,6 @@ Future areas for tests are:
 
 Integration testing between client and extension was not explored. Methods on integration testing should be consulted with via the VSCode team.
 
-# Extension Tests
-
-TODO
-
 # Template Tests
 Generate-test scripts
 - generates all the different permutations of a fullstack project (without azure services)
