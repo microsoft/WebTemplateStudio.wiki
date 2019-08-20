@@ -25,8 +25,6 @@ All of the source code for the client can be found in `src/client`.
 
 ### Actions
 Actions for the Redux store are defined in the Actions folder. An action is a JSON object that consists of a type (a `string`) and a payload (an `object`). All the types and creators for the actions are defined in this folder. 
-Actions are pulled into a component when an interaction requires the redux store to change. The helper method provided by the `react-redux` package is called `mapDispatchToProps`. This helper method maps actions to a component’s props so that actions can be dispatched from interaction with the component.
-Async actions are handled using `redux-thunk`.
 
 [Redux Actions Documentation](https://redux.js.org/basics/actions)  
 [Redux Thunk Tutorial](https://alligator.io/redux/redux-thunk/)
