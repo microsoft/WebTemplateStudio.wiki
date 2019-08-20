@@ -52,12 +52,10 @@ CSS contains styling that is global. For example, all buttons in the front-end u
 ### Reducers
 All reducers for the Redux store are defined here. 
 
-Reducers: https://redux.js.org/basics/reducers
+[Redux Reducers Documentation](https://redux.js.org/basics/reducers)
 
 ### Selectors
 Selectors contain helper methods which takes the Redux store as an argument and returns a specific field. 
-
-React-select: https://github.com/JedWatson/react-select
 
 ### Translations
 Translations contains all the strings and its translations in different languages.
