@@ -62,10 +62,9 @@ Translations contains all the strings and its translations in different language
 
 # Redux Architecture
 
-Redux is employed as the state management library for the Front-end application. Read Redux docs for more information [here](https://redux.js.org/introduction/getting-started)
-Docs for integrating Redux with a React application can be found [here](https://redux.js.org/basics/usage-with-react)
+Redux is employed as the state management library for the Front-end application. Read Redux docs for more information [here](https://redux.js.org/introduction/getting-started). Docs for integrating Redux with a React application can be found [here](https://redux.js.org/basics/usage-with-react).
 
-In this section, we shall describe the state architecture of the application. Below is an overview of the state structure of the application:
+Below is an overview of the state structure of the application:
 
 * **vscode**
     * **isVsCodeApiAcquired**: Boolean expression to check if the state contains vscode object
@@ -79,7 +78,7 @@ In this section, we shall describe the state architecture of the application. Be
     * **createProjectButton**: Boolean that is true if the `Create Project` button should be enabled.
     * **enableQuickStart**: Boolean that is true if the user chooses the quick start option to generate the project.
 
-* **Selection**
+* **selection**
     * **appType**: Information that contains what type of application has been selected. In the current setup, this has been defaulted to a Full Stack Application.
     * **frontendFramework**: Object containing information about the front-end framework currently selected by the user.
     * **backendFramework**: Object containing information about the back-end framework currently selected by the user.
