@@ -62,6 +62,8 @@ Translations contains all the strings and its translations in different language
 
 # Redux Architecture
 
+TODO
+
 # Color Themes
 Web Template Studio supports Visual Studio Code's light, dark, and high contrast theme. You can press Ctrl + K then Ctrl + T to choose different color themes in Visual Studio Code.
 
@@ -71,7 +73,31 @@ If you want to use these variables in the client, you have to follow a certain f
 
 When the app is being run in the browser imitates these VSCode themes using `themes.css` and `themeslight.css` for dark and light mode respectively. Otherwise, if it is being ran in the extension, the CSS variables will map to VSCode directly.
 
-# Localization
+# Internationalization and localization
 
-TODO
+Localization is set up using [`react-intl`](https://github.com/formatjs/react-intl) package.
+
+Strings are defined using `defineMessages`. 
+
+```
+const messages = defineMessages({
+  changeItemName: {
+    id: "draggableSidebarItem.changeItemName",
+    defaultMessage: "Change Item Name"
+  },
+  deleteItem: {
+    id: "draggableSidebarItem.deleteItem",
+    defaultMessage: "Delete item"
+  }
+});
+```
+
+Components that require localized strings are exported after wrapping them in `injectIntl`.  
+e.g. `export default injectIntl(DraggableSidebarItem);`
+
+Doing this will pass the `intl` as a prop to the component. Then, the component can use `intl.formatMessage()` which will localize the message.
+
+Currently, the client does not have the ability to detect the locale of a developer and understand the developer’s native language. However, instructions on doing this can be found [here](https://medium.freecodecamp.org/setting-up-internationalization-in-react-from-start-to-finish-6cb94a7af725).
+
+
 
