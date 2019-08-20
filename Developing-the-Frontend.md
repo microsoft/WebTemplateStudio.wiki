@@ -64,6 +64,9 @@ Translations contains all the strings and its translations in different language
 
 Redux is employed as the state management library for the Front-end application. Read Redux docs for more information [here](https://redux.js.org/introduction/getting-started). Docs for integrating Redux with a React application can be found [here](https://redux.js.org/basics/usage-with-react).
 
+Screenshot of Redux DevTools:
+![image](https://user-images.githubusercontent.com/21695878/63388153-4e534b80-c35c-11e9-821b-6891c56d972d.png)
+
 Below is an overview of the state structure of the application:
 
 * **vscode**
@@ -85,7 +88,7 @@ Below is an overview of the state structure of the application:
     * **pages**: Array signifying all the pages selected by the user
     * **services**:
          * **AzureFunctions**: contains information about the available azure functions and the selections made by the user.
-         * **cosmosDB**: contains information about the available cosmosDB APIs and the selections made by the user.
+         * **cosmosDB**: contains information about the available Cosmos DB APIs and the selections made by the user.
          * **AppService**: contains information about the app service and the selections made by the user.
     * **outputPathObject**: Object containing the destination path of the project and validation status.
     * **pageCount**: Object containing information about the count of each type of page selected. This helps to determine the count that would be appended to the next page selected by the user.
@@ -105,7 +108,7 @@ Below is an overview of the state structure of the application:
         * **AppService**: Object containing information if the azure app service was deployed successfully.
 
 * **dependencyInfo**:
-    * **dependencies**: Object containing the various dependencies like `Node` and ‘Python’ along with the status if they have been installed in the user’s machine.
+    * **dependencies**: Object containing the various dependencies like `Node` and `Python` along with the status if they have been installed in the user’s machine.
 
 * **versions**:
     * **templatesVersion**: current version of the templates used by the extension.
