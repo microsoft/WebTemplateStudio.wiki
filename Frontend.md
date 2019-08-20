@@ -77,7 +77,7 @@ When the app is being run in the browser imitates these VSCode themes using `the
 
 Localization is set up using [`react-intl`](https://github.com/formatjs/react-intl) package.
 
-Strings are defined using `defineMessages`. 
+Strings are defined using `defineMessages()`. 
 
 ```
 const messages = defineMessages({
@@ -92,7 +92,7 @@ const messages = defineMessages({
 });
 ```
 
-Components that require localized strings are exported after wrapping them in `injectIntl`.  
+Components that require localized strings are exported after wrapping them in `injectIntl()`.  
 e.g. `export default injectIntl(DraggableSidebarItem);`
 
 Doing this will pass the `intl` as a prop to the component. Then, the component can use `intl.formatMessage()` which will localize the message.
