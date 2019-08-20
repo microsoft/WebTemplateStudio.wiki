@@ -16,6 +16,7 @@ To utilize the CoreTS CLI,
 1. build the CLI executable from the CoreTS source code, which is the GitHub submodule code, and store the executable in to the folder src/extension/corets-cli.
 2. use a child_process to start the CLI executable.
 3. send commands to the CLI and get reponses.
+
 [Code](https://github.com/microsoft/WebTemplateStudio/pull/916)
 
 There are 6 commands available in the CLI:
