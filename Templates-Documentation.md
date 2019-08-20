@@ -13,7 +13,7 @@ This portion of templates are depending on users’ pages selection, some code s
 
 **Examples: Angular**
 
-Angular gets verified by experts and experienced users, we implemented the feedbacks from them. More details and merged related PRs can be found in [GitHub Issue #681](https://github.com/microsoft/WebTemplateStudio/issues/681)
+Angular gets verified by experts and experienced users, we implemented the feedbacks from them. More details and merged PRs can be found in [GitHub Issue #681](https://github.com/microsoft/WebTemplateStudio/issues/681)
 
 
 
