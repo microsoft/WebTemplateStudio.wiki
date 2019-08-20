@@ -14,7 +14,7 @@ In the development environment, the extension is often not available for the cli
 [More documentation](https://code.visualstudio.com/api/extension-guides/webview)
 
 
-## Extension call CoreTS CLI
+## How extension call CoreTS CLI
 There are 6 commands available in the CLI:
 1. sync command
 2. get frameworks command
