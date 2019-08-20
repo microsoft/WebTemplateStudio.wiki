@@ -79,10 +79,10 @@ Below is an overview of the state structure of the application:
     * **pagesOptions**: Object containing information about all the pages supported by the application given the frontend framework.
     * **previewStatus**: Boolean that is true if the extension is launched in preview mode
     * **createProjectButton**: Boolean that is true if the `Create Project` button should be enabled.
-    * **enableQuickStart**: Boolean that is true if the user chooses the quick start option to generate the project.
+    * **enableQuickStart**: Boolean that is true if the user chose the quick start option to generate the project.
 
 * **selection**
-    * **appType**: Information that contains what type of application has been selected. In the current setup, this has been defaulted to a Full Stack Application.
+    * **appType**: Information that contains what type of application has been selected. In the current setup, this has been defaulted to Full Stack Application.
     * **frontendFramework**: Object containing information about the front-end framework currently selected by the user.
     * **backendFramework**: Object containing information about the back-end framework currently selected by the user.
     * **pages**: Array signifying all the pages selected by the user
@@ -94,8 +94,8 @@ Below is an overview of the state structure of the application:
     * **pageCount**: Object containing information about the count of each type of page selected. This helps to determine the count that would be appended to the next page selected by the user.
 
 * **azureProfileData**:
-    * **isLoggedIn**: Boolean that is true if the user is logged into azure portal
-    * **profileData**: information about the subscriptions created by the user
+    * **isLoggedIn**: Boolean that is true if the user is logged into Azure portal.
+    * **profileData**: information about the subscriptions created by the user.
 
 * **wizardRoutes**:
     * **isVisited**: Object containing the visited status for each page in the wizard.
@@ -112,4 +112,4 @@ Below is an overview of the state structure of the application:
 
 * **versions**:
     * **templatesVersion**: current version of the templates used by the extension.
-    * **wizardVersion**: current version of the wizard used by the extension
+    * **wizardVersion**: current version of the wizard used by the extension.
