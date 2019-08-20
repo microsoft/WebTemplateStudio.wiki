@@ -6,5 +6,5 @@ There are 6 commands available in the CLI:
 2. get frameworks
 3. get pages
 4. generate: it generates templates based on the project type, pages, front-end and back-end frameworks selected.
-5. get features:it returns available Azure services based on the front-end and back-end frameworks (not used in WebTS)
+5. get features: it returns available Azure services based on the front-end and back-end frameworks (not used in WebTS)
 6. get project types: currently we only support 1 project type, it is FullStack (not used in WebTS)
