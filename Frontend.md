@@ -2,6 +2,8 @@
 
 The front-end for Web Template Studio is built using React, Redux, and TypeScript. This document covers the basics required to get started on developing the client side and contributing to the project.
 
+![image](https://user-images.githubusercontent.com/21695878/63377365-d88fb580-c344-11e9-8a1b-9d95a269df8a.png)
+
 It is recommended that you get comfortable with at least React and TypeScript before getting started on developing. Documentation for the technologies can be found here: 
 1)	[React](https://reactjs.org)
 2)	[TypeScript](https://www.typescriptlang.org/docs/home.html)
@@ -66,6 +68,10 @@ TODO
 
 # Color Themes
 Web Template Studio supports Visual Studio Code's light, dark, and high contrast theme. You can press `Ctrl + K` in Windows/Linux or `Command ⌘ + K` then `Ctrl + T` in Windows/Linux or `Command ⌘ + T` to choose different color themes in Visual Studio Code.
+
+
+Light Theme:
+![image](https://user-images.githubusercontent.com/21695878/63377419-f230fd00-c344-11e9-9700-7ddc2b711dbd.png)
 
 To support different color themes, VSCode CSS theme variables are used so that the webview matches the look and feel of a developer’s VSCode. VSCode's documentation on theme color can be found [here](https://code.visualstudio.com/api/references/theme-color). You can also look at the VSCode CSS variables for each theme by pressing `Ctrl + Shift + P` in Windows/Linux or `Shift ⇧ + Command ⌘ + P` in Visual Studio Code and then running the `Developer: Generate Color Theme From Current Settings` command.
 
