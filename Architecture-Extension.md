@@ -17,7 +17,7 @@ To utilize the CoreTS CLI,
 2. use a child_process to start the CLI executable.
 3. send commands to the CLI and get reponses.
 
-[Code](https://github.com/microsoft/WebTemplateStudio/pull/916)
+[Link to the code](https://github.com/microsoft/WebTemplateStudio/pull/916)
 
 There are 6 commands available in the CLI:
 1. sync command
