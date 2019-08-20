@@ -12,6 +12,7 @@ The second step is to create pages templates for the frontend framework. There 4
 This portion of templates are depending on users’ pages selection, some code snippet will be needed to insert into the default templates, like items on the navigation bar, routings, etc. [How to do composition](https://github.com/microsoft/WindowsTemplateStudio/blob/dev/docs/templates.md)
 
 **Status about Angular/React/Vue**
+
 React is the most popular frontend framework. However, there is some feedback from React experienced users that could be implemented. More details can be found in [GitHub Issue #1067](https://github.com/microsoft/WebTemplateStudio/issues/1067).
 
 Angular got verified by experts and experienced users, we implemented the feedback from them. More details and merged PRs can be found in [GitHub Issue #681](https://github.com/microsoft/WebTemplateStudio/issues/681).
