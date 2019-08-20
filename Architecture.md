@@ -9,5 +9,7 @@ There are 6 commands available in the CLI:
 5. get features: it returns available Azure services based on the front-end and back-end frameworks (not used in WebTS)
 6. get project types: currently we only support 1 project type, it is FullStack (not used in WebTS)
 
+Example:
+The frameworks shown in the page, all those 5 frameworks information are coming from CoreTS CLI.
 
 [Code](https://github.com/microsoft/WebTemplateStudio/pull/916)
