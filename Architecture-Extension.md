@@ -1,4 +1,8 @@
-![architecture](https://user-images.githubusercontent.com/12874317/63375639-0672fb00-c341-11e9-8893-b79ac1c8a42b.PNG)
+**Old Architecture**
+![old architecture](https://user-images.githubusercontent.com/12874317/63382306-46d97580-c34f-11e9-9eb2-5c8f63312a0f.PNG)
+
+**New Architecture**
+![new-architecture](https://user-images.githubusercontent.com/12874317/63382312-4b059300-c34f-11e9-88c1-b5c92edefcd7.PNG)
 
 ## How the client communicates with the extension
 The client receives the webview API by using the helper function [acquireVsCodeApi()](https://code.visualstudio.com/api/extension-guides/webview), which is then stored in the application state (Redux store). The application state can be brought into any component in the client, thus providing access to the webview API which is used to communicate with the extension.
