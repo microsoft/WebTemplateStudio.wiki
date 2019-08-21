@@ -13,9 +13,9 @@ This portion of templates are depending on users’ pages selection, some code s
 
 **Status about Angular/React/Vue**
 
-React is the most popular frontend framework. However, there is some feedback from React experienced users that could be implemented. More details can be found in [GitHub Issue #1067](https://github.com/microsoft/WebTemplateStudio/issues/1067).
+React is the most popular frontend framework. **TODO**: However, there is some feedback from React experienced users that could be implemented. More details can be found in [GitHub Issue #1067](https://github.com/microsoft/WebTemplateStudio/issues/1067).
 
-Angular got verified by experts and experienced users, we implemented the feedback from them. More details and merged PRs can be found in [GitHub Issue #681](https://github.com/microsoft/WebTemplateStudio/issues/681). TODO: there is feedback from John Papa and it would be nice to implement them, details can be found in [GitHub Issue #1123](https://github.com/microsoft/WebTemplateStudio/issues/1123)
+Angular got verified by experts and experienced users, we implemented the feedback from them. More details and merged PRs can be found in [GitHub Issue #681](https://github.com/microsoft/WebTemplateStudio/issues/681). **TODO**: there is feedback from John Papa and it would be nice to implement them, details can be found in [GitHub Issue #1123](https://github.com/microsoft/WebTemplateStudio/issues/1123)
 
 Vue.js was also verified by experts and improved based on the feedback. [GitHub Issue #978](https://github.com/microsoft/WebTemplateStudio/issues/978)
 
