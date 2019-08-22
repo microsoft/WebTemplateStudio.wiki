@@ -21,6 +21,17 @@ To utilize the CoreTS CLI,
 2. use a child_process to start the CLI executable.
 3. send commands to the CLI and get reponses.
 
+### How to spawn a process to run the cli
+`const process = spawn(cliPath, [], {  cwd: cliWorkingDirectory }); `
+
+`// writable stream   `  
+                               
+`this._processCli.stdin.write(syncCommand);`
+
+`// readable stream `
+                                
+`process.stdout.on("data", (data) => {console.log(data);}) `
+
 There are 6 commands available in the CLI:
 1. sync command
 2. get frameworks command
