@@ -12,6 +12,15 @@ In the Azure form, we no longer provide the option to choose to deploy to an exi
 
 Once the resource group is created, the deployment for the other Azure services will start.
 
-When Azure Cosmos DB and App Service are both added to a project, Web Template Studio will update the App Service application settings. Once the web app is deployed to App Service, it will be connected with Azure Cosmos DB without having to manually configure it.
+**Azure App Service:**
+
+A B1 App Service Plan will be created. For more information about App Service Plan, visit [here](https://azure.microsoft.com/en-us/pricing/details/app-service/plans/).
+
+**Azure Cosmos DB:**
 
 If you added Azure Cosmos DB and want to start the web app locally, make sure to click "Yes" on the prompt that shows up on the lower right corner of your screen after the database is deployed.
+
+**Azure Cosmos DB and App Service:**
+
+When Azure Cosmos DB and App Service are both added to a project, Web Template Studio will update the App Service application settings. Once the web app is deployed to App Service, it will be connected with Azure Cosmos DB without having to manually configure it.
+
