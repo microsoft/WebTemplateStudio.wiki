@@ -1,4 +1,4 @@
-Welcome to the WebTemplateStudio (WTS) wiki!
+Welcome to the WebTemplateStudio wiki!
 
 To develop on the code base, read the [Getting Started Page](wiki/Getting-Started).
 
