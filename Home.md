@@ -1,8 +1,9 @@
 Welcome to the WebTemplateStudio wiki!
 
-To develop on the code base, read the [Getting Started Page](wiki/Getting-Started).
+Here is where we'll be keeping our notes and thoughts. We will not be using this for actual individual work tracking / bug tracking, those will be proper issues but can help in figuring out how to best break up work.
 
-For more on the development of WTS, read about the [[Architecture]], [[Templates]], [Front End](Developing-the-Frontend), and [[Testing]]
+## Documentation
 
-To learn more about the accessibility and what has been done to accommodate that, read the [Accessibility Page](wiki/Accessibility), [Color Page](wiki/Color-Themes) and [[Internationalization]].
+For documentation, our [docs area in the repository](https://github.com/Microsoft/WebTemplateStudio/tree/release/docs) is where to go.
+
 
