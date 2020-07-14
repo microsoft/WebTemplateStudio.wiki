@@ -1,3 +1,5 @@
+_TODO: Move to arquitecture docs once https://github.com/microsoft/WebTemplateStudio/issues/1310 is done_
+
 ## Client 
 Localization is set up using [`react-intl`](https://github.com/formatjs/react-intl) package.
 
